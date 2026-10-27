@@ -1,0 +1,15 @@
+[
+  {
+    "id": "env",
+    "type": "deploy_env",
+    "env_id": "cinder-firecrawl-observed",
+    "sandbox_type": "local"
+  },
+  {
+    "id": "serve",
+    "type": "env_outcome_verifier",
+    "env_id": "cinder-firecrawl-observed",
+    "file_artifact_id": "check_cinder-firecrawl-observed",
+    "verifier_id": "serve"
+  }
+]

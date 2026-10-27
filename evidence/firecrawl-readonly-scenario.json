@@ -1,0 +1,57 @@
+{
+  "browser": {
+    "mode": "launch",
+    "executable_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "headless": true
+  },
+  "start_url": {
+    "url": "https://www.firecrawl.dev/app/t/jgM8LRQtnJN",
+    "query": []
+  },
+  "environment": {
+    "viewport": { "width": 1440, "height": 1000, "device_scale_factor": 1 },
+    "locale": "en-US",
+    "timezone": "UTC",
+    "color_scheme": "light",
+    "reduced_motion": "reduce",
+    "service_workers": "block"
+  },
+  "actions": [
+    {
+      "step_id": "signin_ready",
+      "action": "wait_for",
+      "timeout_ms": 30000,
+      "locator": { "kind": "css", "selector": "input[type=email]" },
+      "state": "visible"
+    },
+    {
+      "step_id": "public_home",
+      "action": "goto",
+      "timeout_ms": 30000,
+      "destination": { "url": "https://www.firecrawl.dev/", "query": [] },
+      "wait_until": "domcontentloaded"
+    },
+    {
+      "step_id": "home_ready",
+      "action": "wait_for",
+      "timeout_ms": 30000,
+      "locator": { "kind": "css", "selector": "main" },
+      "state": "visible"
+    },
+    {
+      "step_id": "settle",
+      "action": "wait_for_timeout",
+      "duration_ms": 1500
+    }
+  ],
+  "capture": {
+    "after_each_step": ["url", "accessibility"],
+    "at_end": ["url", "dom", "accessibility", "screenshot"],
+    "events": ["console"],
+    "network": {
+      "request_body": false,
+      "response_body": true,
+      "header_values": false
+    }
+  }
+}
