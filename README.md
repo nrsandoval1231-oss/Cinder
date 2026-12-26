@@ -37,3 +37,9 @@ Development keys are stored in `data/store.json`. The local server currently bin
 npm test
 npm run build
 ```
+
+## Builder handoff
+
+[STATE.md](STATE.md) · [MISSION.md](MISSION.md) · [AGENTS.md](AGENTS.md) · [CLAUDE.md](CLAUDE.md) · [MEMORY.md](MEMORY.md)
+
+[README.md](README.md) · [verify.mjs](scripts/verify.mjs)
