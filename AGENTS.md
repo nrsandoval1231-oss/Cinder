@@ -1,5 +1,7 @@
 # Cinder builder guide
 
+When stuck, uncertain, or recovering from context loss, reread the canonical PRD (or the governing mission or specification if no PRD exists), confirm the intended outcome and acceptance criteria, then continue within the approved scope.
+
 ## What this is
 
 Let developers collect web data through a local API and inspect results in a console.
